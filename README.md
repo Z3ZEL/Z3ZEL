@@ -15,8 +15,4 @@
 🔗 [https://github.com/Z3ZEL](https://github.com/Z3ZEL)
 
 # → Engineering student in computer science
-
-> I'm Rodriguez Esteban, student at [ENSEIRB-MATMECA](https://enseirb-matmeca.bordeaux-inp.fr/fr) in Bordeaux. I'm french, I can speak, write and understand it but I’ve also good command of spoken and written English. I'm involved in preserving our environment heritage and with time I want to work in this field, put my skills into this cause.
-> 
-
 ---
