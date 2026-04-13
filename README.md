@@ -6,7 +6,7 @@
 
 📞 +33 6 09 80 07 58
 
-🏠 33400 Bordeaux FRANCE
+🏠 Lausanne, Switzerland 
 
 🌐 [www.rodriguez-esteban.com](https://rodriguez-esteban.com)
 
@@ -14,5 +14,5 @@
 
 🔗 [https://github.com/Z3ZEL](https://github.com/Z3ZEL)
 
-# → Engineering student in computer science
+# → Robotics & embedded systems engineer
 ---
