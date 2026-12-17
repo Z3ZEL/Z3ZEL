@@ -4,8 +4,6 @@
 
 ✉️ contact@rodriguez-esteban.com
 
-📞 +33 6 09 80 07 58
-
 🏠 Lausanne, Switzerland 
 
 🌐 [www.rodriguez-esteban.com](https://rodriguez-esteban.com)
